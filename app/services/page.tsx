@@ -1,4 +1,5 @@
-import type { CSSProperties, Metadata } from "next";
+import type { Metadata } from "next";
+import type { CSSProperties } from "react";
 import PageScrollMotion from "../shared-page-motion";
 import SiteMenu from "../site-menu";
 import SiteHeader from "../site-header";

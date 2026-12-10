@@ -20,8 +20,11 @@ Extract the source archive first, then extract both video archives into the proj
 - Node.js `>=22.13.0`.
 - Install dependencies using `npm ci`.
 - Build using `npm run build`.
+- For Vercel, `vercel.json` selects `npm run build:vercel`, which runs the
+  native Next.js build and produces `.next/`.
 - `npm test` runs a production build and rendered HTML smoke test.
-- Build output is generated in `dist/`; do not edit generated files.
+- Cloudflare build output is generated in `dist/`; Vercel output is generated in
+  `.next/`. Do not edit generated files.
 
 Build helper scripts use Bash and GNU `timeout` and target Linux. Confirm the CI runner supports these before running the scripts. `node_modules` and generated output are intentionally omitted.
 

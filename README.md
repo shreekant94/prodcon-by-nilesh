@@ -93,9 +93,14 @@ actions tied to the current ChatGPT user. Leave public content anonymous.
 - `npm run install:ci`: perform the one bounded lockfile install
 - `npm run dev`: start the Vite/Vinext development server
 - `npm run build`: build the deployable Sites artifact
+- `npm run build:vercel`: create a native Next.js build for Vercel
 - `npm run start`: start the built Vinext application
 - `npm test`: build and verify the rendered development-preview metadata
 - `npm run db:generate`: generate Drizzle migrations after schema changes
+
+Vercel uses `npm run build:vercel` via `vercel.json` and writes the standard
+`.next/` output. The default `npm run build` remains the Cloudflare Workers
+build and writes to `dist/`.
 
 Use build commands for targeted diagnosis after a remote failure, not as part of the normal checkpoint path.
 
