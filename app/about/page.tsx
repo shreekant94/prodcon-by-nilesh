@@ -76,7 +76,7 @@ export default function AboutPage() {
             <p className="about-kicker"><span /> About Prodcon</p>
             <h1 id="about-hero-title">People and technology, <em>moving business forward.</em></h1>
             <p className="about-hero-summary">For more than 25 years, we have helped organisations bring together the capability, expertise and support their work depends on.</p>
-            <a className="about-scroll-link" href="#story"><span>Discover Prodcon</span><i>↓</i></a>
+            <a className="about-scroll-link" href="#scale-and-reach"><span>Discover Prodcon</span><i>↓</i></a>
           </div>
           <div className="about-film-player" data-about-hero-media>
             <div className="about-film-player-top"><span>Prodcon corporate film</span><span>06:11</span></div>
