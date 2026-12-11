@@ -1104,7 +1104,9 @@ a { color: inherit; text-decoration: none; }
   .business-route-hero { min-height: 510px; margin-bottom: 34px; }
   .business-route-section { background-position: center top, center top, 61% top; }
   .business-route-intro { padding: 28px 24px; }
-  .business-route-intro h2 { font-size: clamp(24px, 7.7vw, 46px); }
+    .business-route-intro h2 {
+      font-size: clamp(24px, 7.7vw, 46px) !important;
+    }
   .business-route-summary { font-size: 16px; }
   .business-route-card { min-height: 280px; padding: 24px; }
 }
