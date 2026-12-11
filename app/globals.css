@@ -2038,6 +2038,10 @@ a { color: inherit; text-decoration: none; }
 .services-footer { margin-top: 0; }
 
 @media (max-width: 900px) {
+  html,
+  body {
+    overflow-x: clip;
+  }
   .glance-story {
     height: auto;
     min-height: 0;
@@ -2102,6 +2106,9 @@ a { color: inherit; text-decoration: none; }
   
     .compact-navigation {
       opacity: 1;
+      width: 100%;
+      max-width: 100vw;
+      overflow-x: clip;
     }
   
     .compact-navigation .menu-trigger {
@@ -2115,7 +2122,7 @@ a { color: inherit; text-decoration: none; }
     }
   
     .compact-menu {
-      width: min(460px, 82vw);
+      width: min(360px, 82vw);
       height: 100vh;
       height: 100dvh;
       min-height: 0;
